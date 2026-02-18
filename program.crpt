@@ -1,0 +1,12 @@
+let pi = 3.14159;
+
+func circumference(radius) {
+    return 2 * pi * radius;
+}
+
+for (let i = 1; i <= 10; i++) {
+    print i;
+    print ": ";
+    print circumference(i);
+    print "\n";
+}
